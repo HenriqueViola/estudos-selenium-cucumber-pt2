@@ -1,0 +1,84 @@
+package br.ce.wcaquino.steps;
+
+import org.openqa.selenium.WebDriver; 
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.cucumber.java.PendingException;
+import io.cucumber.java.es.Dado;
+import io.cucumber.java.it.Quando;
+import io.cucumber.java.pt.Então;
+
+public class InserirContasSteps {
+
+	@Dado("que estou acessando a aplicação")
+    public void queEstouAcessandoAAplicacao() throws Throwable {
+		WebDriver driver = new ChromeDriver();
+		driver.get("https//srbarriga.herokuapp.com");
+    }
+
+    @Quando("informo o usuário {string}")
+    public void informoOUsuario(String usuario) throws Throwable {
+        // TODO: implementar
+        throw new PendingException();
+    }
+
+    @Quando("a senha {string}")
+    public void aSenha(String senha) throws Throwable {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Quando("seleciono entrar")
+    public void selecionoEntrar() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Então("visualizo a página inicial")
+    public void visualizoAPaginaInicial() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Quando("seleciono Contas")
+    public void selecionoContas() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Quando("seleciono Adicionar")
+    public void selecionoAdicionar() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Quando("informo a conta {string}")
+    public void informoAConta(String conta) {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Quando("seleciono Salvar")
+    public void selecionoSalvar() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Então("a conta é inserida com sucesso")
+    public void aContaÉInseridaComSucesso() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Então("sou notificar que o nome da conta é obrigatório")
+    public void souNotificarQueONomeDaContaÉObrigatório() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+
+    @Então("sou notificado que já existe uma conta com esse nome")
+    public void souNotificadoQueJaExisteUmaContaComEsseNome() {
+        // TODO: implementar
+        throw new io.cucumber.java.PendingException();
+    }
+}
